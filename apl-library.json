@@ -1,0 +1,20 @@
+{
+  "name": "fastapi_csrf_protect",
+  "package": "fastapi-csrf-protect",
+  "version": "1.0.0",
+  "title": "مكتبة fastapi_csrf_protect — مكتبة fastapi_csrf_protect للغة APL للغة APL",
+  "description": "مكتبة fastapi_csrf_protect للغة APL. كلمات عربية للغة APL تلف حزمة fastapi_csrf_protect.",
+  "entry": "fastapi_csrf_protect_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "fastapi-csrf-protect"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "fastapi_csrf_protect"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-fastapi_csrf_protect"
+}
