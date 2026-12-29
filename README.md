@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة fastapi_csrf_protect للغة APL
 
 مكتبة fastapi_csrf_protect للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `fastapi_csrf_protect`.
